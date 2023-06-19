@@ -1,0 +1,1 @@
+Commencer par copier-coller l'ancienne version Word ici 😃
