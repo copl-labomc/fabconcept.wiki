@@ -14,13 +14,13 @@ Les deux moteurs sont couplés à une “lead screw” qui permet de déplacer l
 Comme un seul moteur n’est pas suffisant pour que l’alimentation de la préforme soit stable il faut que celui-ci soit couplé à un système de guidage. Encore une fois, ce système doit être le plus robuste possible pour que l’alimentation soit stable.
 (Schémas)
 
-# Cerveaux du système:
+# Servo du système:
 
 ### Arduino:
 Pour contrôler le back war du système on utilise un arduino qui va contrôler l’alimentation de la préforme avec une library qui comporte la vitesse de d’insertion de la préforme dans le fourneau selon certaine caractéristique de de la préforme.
 
 ### Arduino UNO Rev3 board:
-Ce “Shield” sert a donné au Arduino la capacité de contrôler plusieurs moteurs à la fois ainsi que d’implémenter un asservissement PID. Il produit en sortie une basse tension ce qui est parfait pour alimenter les trois moteurs de la tour a fibre.
+Ce “Shield” sert a donner au Arduino la capacité de contrôler plusieurs moteurs à la fois ainsi que d’implémenter un asservissement PID. Il produit en sortie une basse tension ce qui est parfait pour alimenter les trois moteurs de la tour a fibre.
 
 # Étirage de la fibre:
 
