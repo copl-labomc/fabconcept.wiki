@@ -1,1 +1,3 @@
-This project doesn't have overall wiki documentation at the moment, but a _Cahier des charges_ (in French) following the fiber drawing tower development is available here, with the table of content (TOC) link. 
+This project doesn't have overall wiki documentation at the moment, but a _Cahier des charges_ (in French) for the fiber drawing tower development is available here, with the table of content (TOC) link. :arrow_right:
+
+_**Note concerning Solidworks used at COPL for Computer-Aided Design**_ : Make sure you have all the parts of the assembly in the file when you open it. Solidworks can create an assembly by opening the parts in the same folder, so if you try to open an assembly and the file cannot find the parts, an error will occur.
