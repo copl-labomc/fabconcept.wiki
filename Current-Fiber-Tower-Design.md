@@ -1,4 +1,4 @@
-Ce document permet d'identifier les composants nécessaires à la conception d’une tour à fibre plastique. Il y aura ensuite une section dédiée au magasinage des pièces pour la conception de la machine.
+Ce document permet d'identifier les composants nécessaires à la conception d’une tour à fibre plastique. Il y aura ensuite une section dédiée au magasinage des pièces pour la conception de la machine. For usage instructions, see the Equipment table in the Inventaire base on Airtable.
 
 # **Alimentation de la préforme:**
 
