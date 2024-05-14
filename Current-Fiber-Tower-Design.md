@@ -47,6 +47,10 @@ Les moteurs sont contrôlés par un Arduino UNO. Le moteur de la préforme est c
 ### GUI (General User Interface)
 L'Arduino est branché à un ordinateur portable qui affiche l'interface graphique de contrôle. L'ordinateur communique avec le module Arduino par communication Serial. Il reçoit la vitesse des deux moteurs ainsi que le diamètre mesuré par le capteur laser. Sur l'interface, des boutons pour partir et arrêter les moteurs sont présents. La vitesse des deux moteurs est aussi affichée.
 
+### Diagramme fonctionnel
+
+![Diagramme fonctionnel](https://github.com/copl-labomc/fabconcept/assets/151687285/71866a91-7a97-4be3-82f0-f7d5a1e8f4a5)
+
 
 
 
