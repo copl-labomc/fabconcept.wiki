@@ -7,48 +7,52 @@ Cette section comporte toutes les parties qui servent à insérer la préforme d
 ### Système de centralisation de la préforme:
 Ce système doit permettre de centrer la préface dans le four pour que celle-ci soit uniformément chauffée. Ce système doit être robuste et le plus précis possible. Il doit aussi être en mesure de tenir la préforme suffisamment solide pour que celle-ci ne glisse pas durant l’étirage de la fibre.
 
-### Moteurs:
-Les deux moteurs sont couplés à une “lead screw” qui permet de déplacer la plateforme du système de centralisation du haut vers le bas pour insérer la préforme dans le fourneau. Ce système doit être assez puissant et rigide pour que la force appliquée sur le tirage de la fibre n’impacte pas le rythme d’alimentation de la préforme.
+### Moteur:
+Un moteur est couplés à une “lead screw” qui permet de déplacer la plateforme du système de centralisation du haut vers le bas pour insérer la préforme dans le fourneau. Ce système doit être assez puissant et rigide pour que la force appliquée sur le tirage de la fibre n’impacte pas le rythme d’alimentation de la préforme. La préforme est guidée tranquillement dans le fourneau.
 
-### Système de guidage:
-Comme un seul moteur n’est pas suffisant pour que l’alimentation de la préforme soit stable il faut que celui-ci soit couplé à un système de guidage. Encore une fois, ce système doit être le plus robuste possible pour que l’alimentation soit stable.
-(Schémas)
+### Fourneau
 
-# Servo du système:
-
-### Arduino:
-Pour contrôler le back war du système on utilise un arduino qui va contrôler l’alimentation de la préforme avec une library qui comporte la vitesse de d’insertion de la préforme dans le fourneau selon certaine caractéristique de de la préforme.
-
-### Arduino UNO Rev3 board:
-Ce “Shield” sert a donner au Arduino la capacité de contrôler plusieurs moteurs à la fois ainsi que d’implémenter un asservissement PID. Il produit en sortie une basse tension ce qui est parfait pour alimenter les trois moteurs de la tour a fibre.
+Le fourneau est alimenté par un contrôleur de température Omron G3PW. Celui-ci garde la température constante à 280&deg; C. Cette partie est indépendante du reste du système et est activé en branchant le fil électrique étiqueté (Je m'en rappelle plus) dans une prise de courant. 
 
 # Étirage de la fibre:
 
-### Outil de mesure:
-De petite modification au niveau de la composition de la préforme, du débit de gaz interne la  fibre ou encore au niveau de plusieurs entreprises proposent des jauges de diamètre pour les tours d'étirage de fibres qui utilisent des lasers pour des mesures précises, atteignant une précision de l'ordre de quelques centaines de micromètres. Cet outil doit être monté sur une structure stable pour que la mesure de la fibre soit exacte.
+## Outils de mesure:
 
-### Thermomètre:
-Pour s’assurer un étirage constant et que la fournaise produise toujours la même chaleur, l’utilisation d’un thermomètre est donc utile durant l’étirage de la fibre.
-
-### Moteur + tensiomètre:
-Pour l’étirage de la fibre, le moteur doit pouvoir transmettre la tension de la fibre à l'Arduino. Pour ce faire, il va falloir utiliser un moteur qui comporte un tensiomètre intégrer. Le moteur n’a pas besoin de tourner a de grande vitesse mais seulement d’avoir un torque assez puissant.
-(Schémas)
-
-
-# Matériel à acheter:
+De petites modifications au niveau de la composition de la préforme, du débit de gaz, etc. modifient le diamètre de la fibre lorsqu'elle est étirée. Il faut donc continuellement vérifier l'état de la fibre avec différents outils de mesure. 
 
 ### Mesure du diamètre:
-Keyence Complete package (Single-axis) IG-010 communicateur + IG-1000 tête de mesure modulaire (Ce modèle est un modèle temporaire qui sera amélioré pour le système plus précis qui suit)
-Keyence Complete package (Dual-axis) LS-9006D tête de mesure à deux axes avec une technologie LED + LS-9501P communicateur + CB-B3 cable
+Le diamètre de la fibre doit continuellement être mesuré afin d'ajuster la vitesse à laquelle elle est étirée. Cette mesure est effectuée à l'aide du capteur laser IG-010 de Keyence. 
 
-### Arduino UNO:
-https://store.arduino.cc/usa/arduino-uno-rev3
-Arduino UNO Rev3 board:
-https://www.adafruit.com/product/1438
+### Thermomètre:
+Le contrôleur de température s'occupe de mesurer la température avec un thermocouple et de la garder constante.
 
-## Matériel à produire:
+### Cabestan:
+Un deuxième moteur fait tourner deux roues. Cette partie, appelée cabestan, étire la fibre à vitesse constante lorsque celle-ci est coincée entre les deux roues. Pour le moment, le moteur est trop lent et l'étirage se fait à la main.
 
-### Structure de la tour:
+### Bobine
+Une bobine pour enrouler la fibre nouvellement étirée est située en dessous du cabestan. Elle doit être tournée à la main, mais elle devrait être motorisée dans un avenir proche.
+
+# Contrôle du système:
+
+### M415B Stepper Motor Driver 
+Les moteurs sont actionnés avec des modules M415B. Ils sont présentement configurés à un courant maximal de 0,42A et aucun microstepping.
+
+### Source d'alimentation
+L'alimentation des moteurs et du capteur est fournie par la source CA-U4 de Keyence. Cette source a une sortie de 24V et un courant maximal de 6,5A.
+
+
+### Arduino:
+Les moteurs sont contrôlés par un Arduino UNO. Le moteur de la préforme est connecté aux pins 4 et 5 tandis que le moteur du cabestan est connecté aux pins 2 et 3. Deux potentiomètres, reliés aux pins A0 et A1 servent à modifier la vitesse des moteurs. Le capteur laser est quant a lui branché à la pin A2. On utilise la librairie AccelStepper pour le contrôle des moteurs.
+
+### GUI (General User Interface)
+L'Arduino est branché à un ordinateur portable qui affiche l'interface graphique de contrôle. L'ordinateur communique avec le module Arduino par communication Serial. Il reçoit la vitesse des deux moteurs ainsi que le diamètre mesuré par le capteur laser. Sur l'interface, des boutons pour partir et arrêter les moteurs sont présents. La vitesse des deux moteurs est aussi affichée.
+
+
+
+
+# Idées pas encore implémentées
+- Tensiomètre pour mesurer la tension de la fibre
+- Contrepoids de soutien pour la stabilité de la tour
+
+### Structure de la tour (Whatever that means):
 Pied de soutien: Le pied de soutien est une grande plaque avec un ancrage pour insérer des breadboard optique. Il va falloir poser un contre poid (Le "backboard" bread optique joue le rôle de poid) pour s’assurer que la structure de la tour soit stable. L’ajout rail optique pour le soutien et pour ajout de matériel de mesure serait intéressant.
-
-
