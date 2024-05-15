@@ -4,7 +4,7 @@ This project doesn't have overall wiki documentation at the moment, but a _Cahie
 
 
 ### [[Fiber Tower Design|Fiber Tower Design]]
-This page contains all the information for the current fiber tower's physical design. (English version coming soon)
+This page contains all the information for the current fiber tower's physical design.
 
 ### Repository structure
 
