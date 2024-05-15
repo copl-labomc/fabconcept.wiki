@@ -12,7 +12,7 @@ This page contains all the information for the current fiber tower's physical de
 ![fabconcept file tree](https://github.com/copl-labomc/fabconcept/assets/151687285/d80e3938-911f-4e58-9fd7-4e83607b0959)
 
 
-### [[Electronics|]]
+### [[Electronics|[Schéma du circuit de la tour]]]
 
 (Future electronics page)
 
