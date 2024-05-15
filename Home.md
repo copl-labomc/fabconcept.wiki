@@ -10,5 +10,13 @@ This page contains all the information for the current fiber tower's physical de
 
 (Find a way to print a nice tree command here)
 
+### Elexctronics
+
+(Future electronics page)
+
+### User guide
+
+...
+
 
 _**Note concerning Solidworks used at COPL for Computer-Aided Design**_ : Make sure you have all the parts of the assembly in the file when you open it. Solidworks can create an assembly by opening the parts in the same folder, so if you try to open an assembly and the file cannot find the parts, an error will occur.
