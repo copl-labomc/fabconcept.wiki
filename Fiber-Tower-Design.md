@@ -1,62 +1,55 @@
-Ce document permet d'identifier les composants nécessaires à la conception d’une tour à fibre plastique. Il y aura ensuite une section dédiée au magasinage des pièces pour la conception de la machine. For usage instructions, see the Equipment table in the Inventaire base on Airtable.
+This document identifies the components necessary for the design of the plastic fiber tower. There will be a section dedicated to the storage of parts for the design of the machine. For usage instructions, see the Equipment table in the Inventaire base on Airtable.
 
-# **Alimentation de la préforme:**
+# **Preform Feeding:**
 
-Cette section comporte toutes les parties qui servent à insérer la préforme dans le fourneau.
+This section includes all the parts used to insert the preform into the furnace.
 
-### Système de centralisation de la préforme:
-Ce système doit permettre de centrer la préface dans le four pour que celle-ci soit uniformément chauffée. Ce système doit être robuste et le plus précis possible. Il doit aussi être en mesure de tenir la préforme suffisamment solide pour que celle-ci ne glisse pas durant l’étirage de la fibre.
+### Preform Holder:
+A temporary preform holder holds the preform in place. It is attached to the lead screw and can move up and down.
 
-### Moteur:
-Un moteur est couplés à une “lead screw” qui permet de déplacer la plateforme du système de centralisation du haut vers le bas pour insérer la préforme dans le fourneau. Ce système doit être assez puissant et rigide pour que la force appliquée sur le tirage de la fibre n’impacte pas le rythme d’alimentation de la préforme. La préforme est guidée tranquillement dans le fourneau.
+### Motor:
+A stepper motor is coupled with a lead screw that allows moving the centralization system platform from top to bottom to insert the preform into the furnace. This system must be powerful and rigid enough so that the force applied during fiber drawing does not impact the preform feeding rate. The preform is smoothly guided into the furnace.
 
-### Fourneau
+### Furnace:
+The furnace is powered by an Omron G3PW temperature controller, maintaining a constant temperature of 280°C. This part is independent of the rest of the system and is activated by plugging the labeled electrical wire (I don't remember which) into a power outlet.
 
-Le fourneau est alimenté par un contrôleur de température Omron G3PW. Celui-ci garde la température constante à 280&deg; C. Cette partie est indépendante du reste du système et est activé en branchant le fil électrique étiqueté (Je m'en rappelle plus) dans une prise de courant. 
+# Fiber Drawing:
 
-# Étirage de la fibre:
+## Measurement Tools:
+Small changes in the composition of the preform, gas flow rate, etc., alter the fiber diameter when it is drawn. Therefore, it is necessary to continuously check the fiber condition with various measuring tools.
 
-## Outils de mesure:
+### Diameter Measurement:
+The fiber diameter must be continuously measured to adjust the drawing speed. This measurement is done using the Keyence IG-010 laser sensor. It is aligned using two 3D-printed holders.
 
-De petites modifications au niveau de la composition de la préforme, du débit de gaz, etc. modifient le diamètre de la fibre lorsqu'elle est étirée. Il faut donc continuellement vérifier l'état de la fibre avec différents outils de mesure. 
+### Thermometer:
+The temperature controller measures the temperature with a thermocouple and keeps it constant.
 
-### Mesure du diamètre:
-Le diamètre de la fibre doit continuellement être mesuré afin d'ajuster la vitesse à laquelle elle est étirée. Cette mesure est effectuée à l'aide du capteur laser IG-010 de Keyence. 
+### Capstan:
+A second motor drives two wheels. This part, called the capstan, draws the fiber at a constant speed when it is pinched between the two wheels. Currently, the motor is too slow, and the drawing is done manually.
 
-### Thermomètre:
-Le contrôleur de température s'occupe de mesurer la température avec un thermocouple et de la garder constante.
+### Spool:
+A spool for winding the newly drawn fiber is located below the capstan. It must be turned manually but will be motorized in the near future.
 
-### Cabestan:
-Un deuxième moteur fait tourner deux roues. Cette partie, appelée cabestan, étire la fibre à vitesse constante lorsque celle-ci est coincée entre les deux roues. Pour le moment, le moteur est trop lent et l'étirage se fait à la main.
+# System Control:
 
-### Bobine
-Une bobine pour enrouler la fibre nouvellement étirée est située en dessous du cabestan. Elle doit être tournée à la main, mais elle devrait être motorisée dans un avenir proche.
+### M415B Stepper Motor Driver:
+The motors are powered by M415B drivers. They are currently configured at a maximum current of 0.42A and no microstepping.
 
-# Contrôle du système:
-
-### M415B Stepper Motor Driver 
-Les moteurs sont actionnés avec des modules M415B. Ils sont présentement configurés à un courant maximal de 0,42A et aucun microstepping.
-
-### Source d'alimentation
-L'alimentation des moteurs et du capteur est fournie par la source CA-U4 de Keyence. Cette source a une sortie de 24V et un courant maximal de 6,5A.
-
+### Power Supply:
+The power for the motors and the sensor is provided by the Keyence CA-U4 source. This source has an output of 24V and a maximum current of 6.5A.
 
 ### Arduino:
-Les moteurs sont contrôlés par un Arduino UNO. Le moteur de la préforme est connecté aux pins 4 et 5 tandis que le moteur du cabestan est connecté aux pins 2 et 3. Deux potentiomètres, reliés aux pins A0 et A1 servent à modifier la vitesse des moteurs. Le capteur laser est quant a lui branché à la pin A2. On utilise la librairie AccelStepper pour le contrôle des moteurs.
+The motors are controlled by an Arduino UNO. The preform motor is connected to pins 4 and 5, while the capstan motor is connected to pins 2 and 3. Two potentiometers, connected to pins A0 and A1, are used to adjust the motor speeds. The laser sensor is connected to pin A2. The AccelStepper library is used for motor control.
 
-### GUI (General User Interface)
-L'Arduino est branché à un ordinateur portable qui affiche l'interface graphique de contrôle. L'ordinateur communique avec le module Arduino par communication Serial. Il reçoit la vitesse des deux moteurs ainsi que le diamètre mesuré par le capteur laser. Sur l'interface, des boutons pour partir et arrêter les moteurs sont présents. La vitesse des deux moteurs est aussi affichée.
+### GUI (General User Interface):
+The Arduino is connected to a laptop displaying the control graphical interface. The computer communicates with the Arduino module via Serial communication. It receives the speed of the two motors and the diameter measured by the laser sensor. The interface includes buttons to start and stop the motors, and the speed of the two motors is also displayed.
 
-### Diagramme fonctionnel
-
+### Functional Diagram:
 ![Diagramme fonctionnel](https://github.com/copl-labomc/fabconcept/assets/151687285/71866a91-7a97-4be3-82f0-f7d5a1e8f4a5)
 
+# Ideas Not Yet Implemented:
+- Tensiometer to measure the fiber tension
+- Support counterweight for tower stability
 
-
-
-# Idées pas encore implémentées
-- Tensiomètre pour mesurer la tension de la fibre
-- Contrepoids de soutien pour la stabilité de la tour
-
-### Structure de la tour (Whatever that means):
-Pied de soutien: Le pied de soutien est une grande plaque avec un ancrage pour insérer des breadboard optique. Il va falloir poser un contre poid (Le "backboard" bread optique joue le rôle de poid) pour s’assurer que la structure de la tour soit stable. L’ajout rail optique pour le soutien et pour ajout de matériel de mesure serait intéressant.
+### Tower Structure (Whatever that means):
+Support Base: The support base is a large plate with an anchorage for inserting optical breadboards. A counterweight (the optical breadboard acts as a weight) will need to be placed to ensure the tower structure is stable. Adding an optical rail for support and additional measurement equipment would be interesting.
