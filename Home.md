@@ -1,1 +1,12 @@
-Welcome to the fabconcept wiki!
+# Welcome to the fabconcept wiki!
+
+This project doesn't have overall wiki documentation at the moment, but a _Cahier des charges_ (in French) for the fiber drawing tower development is available here, with the table of content (TOC) link. :arrow_right:
+
+
+### Design de la tour à fibre (French)
+This page contains all the information for the current fiber tower's physical design. (English version coming soon)
+
+### Repository structure
+
+
+_**Note concerning Solidworks used at COPL for Computer-Aided Design**_ : Make sure you have all the parts of the assembly in the file when you open it. Solidworks can create an assembly by opening the parts in the same folder, so if you try to open an assembly and the file cannot find the parts, an error will occur.
