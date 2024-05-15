@@ -10,7 +10,7 @@ This page contains all the information for the current fiber tower's physical de
 
 (Find a way to print a nice tree command here)
 
-### Elexctronics
+### Electronics
 
 (Future electronics page)
 
