@@ -8,7 +8,8 @@ This page contains all the information for the current fiber tower's physical de
 ### Repository structure
 
 (Find a way to print a nice tree command here)  
-![fabconcept file tree](https://github.com/copl-labomc/fabconcept/assets/151687285/d80e3938-911f-4e58-9fd7-4e83607b0959)
+![fabconcept file tree](https://github.com/copl-labomc/fabconcept/assets/151687285/e7c7df5c-e074-4b27-82e9-794a25ab4b47)
+
 
 
 ### [[Tower control circuit schematics|Tower control circuit schematics]]
