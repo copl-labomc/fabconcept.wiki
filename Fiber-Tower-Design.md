@@ -5,7 +5,7 @@ This document identifies the components necessary for the design of the plastic 
 This section includes all the parts used to insert the preform into the furnace.
 
 ### Preform Holder:
-A temporary preform holder holds the preform in place. It is attached to the lead screw and can move up and down. At max speed, the linear speed is 0,17 mm/s
+A temporary preform holder holds the preform in place. It is attached to the lead screw and can move up and down. At max speed, the linear speed is 0,17 mm/s.
 
 ### Motor:
 A stepper motor is coupled with a lead screw that allows moving the centralization system platform from top to bottom to insert the preform into the furnace. This system must be powerful and rigid enough so that the force applied during fiber drawing does not impact the preform feeding rate. The preform is smoothly guided into the furnace.
