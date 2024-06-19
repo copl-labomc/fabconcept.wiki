@@ -41,7 +41,7 @@ The power for the motors and the sensor is provided by the Keyence CA-U4 source.
 ### Arduino:
 The motors are controlled by an Arduino UNO. The preform motor is connected to pins 4 and 5, while the capstan motor is connected to pins 2 and 3. Two potentiometers, connected to pins A0 and A1, are used to adjust the motor speeds. The laser sensor is connected to pin A2. The AccelStepper library is used for motor control.
 
-### GUI (General User Interface):
+### GUI (Graphical User Interface):
 The Arduino is connected to a laptop displaying the control graphical interface. The computer communicates with the Arduino module via Serial communication. It receives the speed of the two motors and the diameter measured by the laser sensor. The interface includes buttons to start and stop the motors, and the speed of the two motors is also displayed.
 
 ### Functional Diagram:
