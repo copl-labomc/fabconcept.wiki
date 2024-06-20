@@ -28,7 +28,7 @@ The temperature controller measures the temperature with a thermocouple and keep
 A second motor drives two wheels. This part, called the capstan, draws the fiber at a constant speed when it is pinched between the two wheels. Currently, the motor is too slow, and the drawing is done manually.
 
 ### Spool:
-A spool for winding the newly drawn fiber is located below the capstan. It must be turned manually but will be motorized in the near future.
+A spool for winding the newly drawn fiber is located below the capstan. It is automatic and turned with a stepper motor. The 3d-printed adpaters for the motor currently supports only one type of spool. 
 
 # System Control:
 
