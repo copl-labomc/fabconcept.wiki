@@ -12,7 +12,9 @@ This page contains all the information for the current fiber tower's physical de
 
 ### Code documentation
 
-[[pdoc|https://pdoc.dev/docs/pdoc.html]]
+Install [[pdoc|https://pdoc.dev/docs/pdoc.html]]
+Run the command
+'py -m pdoc GUI.py > ..\..\..\..\Documentation\fabconcept.wiki\camarche.md'                                                                                                             
 
 
 ### [[Tower control circuit schematics|Tower control circuit schematics]]
