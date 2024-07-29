@@ -9,6 +9,7 @@ A temporary preform holder holds the preform in place. It is attached to the lea
 
 ### Motor:
 A stepper motor is coupled with a lead screw that allows moving the centralization system platform from top to bottom to insert the preform into the furnace. This system must be powerful and rigid enough so that the force applied during fiber drawing does not impact the preform feeding rate. The preform is smoothly guided into the furnace.
+Note: This motor has a 1:100 gear ratio. Not to be confused with the other old motor which has a 1:51 ratio and the new one which have 1:5.
 
 ### Furnace:
 The furnace is powered by an Omron G3PW temperature controller, maintaining a constant temperature of 280°C. This part is independent of the rest of the system and is activated by plugging the labeled electrical wire (I don't remember which) into a power outlet.
@@ -32,14 +33,14 @@ A spool for winding the newly drawn fiber is located below the capstan. It is au
 
 # System Control:
 
-### M415B Stepper Motor Driver:
-The motors are powered by M415B drivers. They are currently configured at a maximum current of 0.42A and no microstepping.
+### DM542T Stepper Motor Driver:
+The motors are powered by DM542T drivers. Microstepping is probably activated. Make sure to compensate for it in the code
 
 ### Power Supply:
 The power for the motors and the sensor is provided by the Keyence CA-U4 source. This source has an output of 24V and a maximum current of 6.5A.
 
 ### Arduino:
-The motors are controlled by an Arduino UNO. The preform motor is connected to pins 4 and 5, while the capstan motor is connected to pins 2 and 3. Two potentiometers, connected to pins A0 and A1, are used to adjust the motor speeds. The laser sensor is connected to pin A2. The AccelStepper library is used for motor control.
+The motors are controlled by an Arduino UNO. The preform motor is connected to pins 10 and 11, while the capstan motor is connected to pins 6 and 7 and the spool is connected to pins 4 and 5. Two potentiometers, connected to pins A0 and A1, are used to adjust the motor speeds. The laser sensor is connected to pin A2. The AccelStepper library is used for motor control.
 
 ### GUI (Graphical User Interface):
 The Arduino is connected to a laptop displaying the control graphical interface. The computer communicates with the Arduino module via Serial communication. It receives the speed of the two motors and the diameter measured by the laser sensor. The interface includes buttons to start and stop the motors, and the speed of the two motors is also displayed.
@@ -47,9 +48,5 @@ The Arduino is connected to a laptop displaying the control graphical interface.
 ### Functional Diagram:
 ![Diagramme fonctionnel](https://github.com/copl-labomc/fabconcept/assets/151687285/71866a91-7a97-4be3-82f0-f7d5a1e8f4a5)
 
-# Ideas Not Yet Implemented:
-- Tensiometer to measure the fiber tension
-- Support counterweight for tower stability
-
-### Tower Structure (Whatever that means):
-Support Base: The support base is a large plate with an anchorage for inserting optical breadboards. A counterweight (the optical breadboard acts as a weight) will need to be placed to ensure the tower structure is stable. Adding an optical rail for support and additional measurement equipment would be interesting.
+# New ideas/features
+See the Github Issues page
