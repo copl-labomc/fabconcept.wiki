@@ -1,7 +1,7 @@
 This page has all the info on how to operate the fiber tower. If you are just drawing, this guide is for you. If you are the one maintaining or upgrading the tower, see the developper's manual.
 
 ## Installing the preform
-To install the preform, use the preform holder to hold the preform in place. A weight should be attached to the bottom of the preform. The weight's attach point on the preform should be a little lower than the thermocouple yellow plug. To easily move the preform up and down, unscrew the top two screws on the metal cylinder that couples the motor to the lead screw and turn it. Tighten it up when it is in place.
+To install the preform, use the preform holder to hold the preform in place in a way that it does not touch the inside of the oven. A weight should be attached to the bottom of the preform. The weight's attach point on the preform should be a little lower than the thermocouple yellow plug. To easily move the preform up and down, unscrew the top two screws on the metal cylinder that couples the motor to the lead screw and turn it. Tighten it up when it is in place.
 
 
 ## Turning everything on
