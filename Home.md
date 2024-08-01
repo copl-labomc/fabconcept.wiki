@@ -12,9 +12,9 @@ This page contains all the information for the current fiber tower's physical de
 
 ### Code documentation
 
-Install [[pdoc|https://pdoc.dev/docs/pdoc.html]] 
-Clone the wiki repo 
-Run the command 
+Install [[pdoc|https://pdoc.dev/docs/pdoc.html]]  
+Clone the wiki repo  
+Run the command  
 
 `py -m pdoc CODE.py > PATH TO WIKI REPO\doc_file_name.md`  
 Example:
