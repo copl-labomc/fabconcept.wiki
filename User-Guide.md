@@ -1,1 +1,14 @@
-This page has all the info on how to operate the fiber tower
+This page has all the info on how to operate the fiber tower. If you are just drawing, this guide is for you. If you are the one maintaining or upgrading the tower, see the developper's manual.
+
+## Installing the preform
+To install the preform, use the preform holder to hold the preform in place. A weight should be attached to the bottom of the preform. The weight's attach point on the preform should be a little lower than the thermocouple yellow plug. To easily move the preform up and down, unscrew the top two screws on the metal cylinder that couples the motor to the lead screw and turn it. Tighten it up when it is in place.
+
+
+## Turning everything on
+To turn on the tower, make sure the two wires labeled "Jauge" and "Four" are plugged into the power bar. First, turn on the power bar. This will send power to the motors and to the laser sensor as well as start heating the oven. Next, make sure the beige usb cable is plugged into the laptop computer and click on the "Launch fiber tower" executable. This will launch the control interface.
+
+## Heating the preform
+Currently, the optimal temperature to draw at is 170 C. Close the two irises as much as you can to stop turbulent air flow from interfering with the heating. The temperature setting can be adjusted with the temperature controller.
+
+## Drawing the fiber
+Once the weight started falling, let the fiber stretch itself until it is thin enough to fit in the capstan and start it's motor. Once the tip reaches the spool, use a piece of tape to secure it to the spool. Everything should be set up. You can control the capstan and preform speed manually with the potentiometers or you can use the automatic mode by sending a desired diameter. In automatic mode, the theoretical speeds are calculated to draw a fiber with a certain diameter. To use it, the preform's diameter needs to be changes in the config file. The other settings in the config are optimized and should not be modified unless you know what you are doing.
