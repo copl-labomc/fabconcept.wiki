@@ -47,6 +47,3 @@ The Arduino is connected to a laptop displaying the control graphical interface.
 
 ### Functional Diagram:
 ![Diagramme fonctionnel](https://github.com/copl-labomc/fabconcept/assets/151687285/71866a91-7a97-4be3-82f0-f7d5a1e8f4a5)
-
-# New ideas/features
-See the Github Issues page
