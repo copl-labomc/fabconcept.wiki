@@ -2,7 +2,9 @@ Hello new intern, this is past intern. This page contains all the links/info abo
 
 ### Github workflow
 
-We work with a Github repository to manage the files for the tower. If you know how to use git and Github, you can read this section quickly. First, install git on your local computer (mandatory). I recommend using the Github desktop app as well as the Gitlens VScode extension (I prefer using VScode for git stuff but it also works with just the command line). Finally, clone the repository on your computer, using the Github desktop app. To add a new feature to the code, create a branch on Github from the latest up-to-date branch (usually master or develop). Each time a piece of the feature is completed, you can commit it to save it to the repository. Don't forget to add a message that very quickly summariazes the change (or just somtehing funny). To send it to the Github server, you need to push the commits. When the feature is finished, open a pull request to the develop branch (the master branch will be selected as default). Usually, we choose the squash and merge option to merge the new code into the develop branch. This takes all of the new commits and squashes them down into one merge commit. The develop branch is a sort of buffer to test everything before you merge into master. Test the entirety of the code before going further. 
+We work with a Github repository to manage the files for the tower. If you know how to use git and Github, you can read this section quickly. First, install git on your local computer (mandatory). I recommend using the Github desktop app as well as the Gitlens VScode extension (I prefer using VScode for git stuff but it also works with just the command line). Finally, clone the repository on your computer, using the Github desktop app.  
+
+To add a new feature to the code, create a branch on Github from the latest up-to-date branch (usually master or develop). Each time a piece of the feature is completed, you can commit it to save it to the repository. Don't forget to add a message that very quickly summariazes the change (or just somtehing funny). To send it to the Github server, you need to push the commits. When the feature is finished, open a pull request to the develop branch (the master branch will be selected as default). Usually, we choose the squash and merge option to merge the new code into the develop branch. This takes all of the new commits and squashes them down into one merge commit. The develop branch is a sort of buffer to test everything before you merge into master. Test the entirety of the code before going further. 
 
 When everything works, use the auto_py_to_exe module to replace the old executable. This module is installed by running these two commands  
 
@@ -20,8 +22,7 @@ A Github bot was added on Slack to notify everyone when changes are made to the 
 This page contains all the information for the current fiber tower's physical design.
 
 ### Repository structure
-
-(Find a way to print a nice tree command here)  
+ 
 ![fabconcept file tree](https://github.com/copl-labomc/fabconcept/assets/151687285/e7c7df5c-e074-4b27-82e9-794a25ab4b47)
 
 ### [[Code documentation|Automatic Code documentation]]
