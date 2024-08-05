@@ -32,6 +32,9 @@ Initials YearMonthDay-Number
 Ex: AA123456-00
 
 ### New ideas/features
-See the Github Issues page
+All of the new ideas or features requested by you the developper or the team need to be added to the Github Issues page. When you work on a certain issue, assign yourself to the issue to let everyone know what you are working on.
+
+### Github bot
+A Github bot was added on Slack to notify everyone when changes are made to the Github repository. This includes commits, pull requests and issues. 
 
 _**Note concerning Solidworks used at COPL for Computer-Aided Design**_ : Make sure you have all the parts of the assembly in the file when you open it. Solidworks can create an assembly by opening the parts in the same folder, so if you try to open an assembly and the file cannot find the parts, an error will occur.
