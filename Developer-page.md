@@ -22,8 +22,9 @@ A Github bot was added on Slack to notify everyone when changes are made to the 
 This page contains all the information for the current fiber tower's physical design.
 
 ### Repository structure
- 
-![fabconcept file tree](https://github.com/copl-labomc/fabconcept/assets/151687285/e7c7df5c-e074-4b27-82e9-794a25ab4b47)
+
+![fabconcept file tree](https://github.com/user-attachments/assets/9640c705-bbe4-483a-ae1b-74f1d893ccd4)
+
 
 ### [[Code documentation|Automatic Code documentation]]
 
@@ -31,6 +32,7 @@ The python code documentation is created automatically. These are the steps to d
 Install [[pdoc|https://pdoc.dev/docs/pdoc.html]]  
 Clone the wiki repo  
 Run the command  
+
 
 `py -m pdoc CODE.py > PATH TO WIKI REPO\doc_file_name.md`  
 Example:
