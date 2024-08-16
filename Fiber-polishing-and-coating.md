@@ -8,5 +8,6 @@ This includes:
 - The polishing disk
 - The scalpel to cut the fiber
 - Fiber cleaner
+- Glass polishing plate
 
 I recommend to do the last polishing using isopropanol for a nice clean finish.
