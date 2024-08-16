@@ -41,6 +41,8 @@ Example:
 
 (Has to be relative file path for some reason)
 
+I do recommend however to look directly at the code to understand it. I made sure to include as much comments as possible to explain everything.
+
 ### [[Tower control circuit schematics|Tower control circuit schematics]]
 See the circuits page
 
