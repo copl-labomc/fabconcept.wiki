@@ -54,5 +54,7 @@ Ex: AA123456-00
 ### New ideas/features
 All of the new ideas or features requested by you the developper or the team need to be added to the Github Issues page. When you work on a certain issue, assign yourself to the issue to let everyone know what you are working on.
 
+That being said, I believe the first thing to do should be finishing up the electronics. A box from digikey should have already arrived (It took too long for me to receive). Early designs of the electronics box can be found in my lab notebooks on Airtable (the last ones). I soldered everything instead of using a breadboard so everything stays in place. It's not perfect and can still be upgraded.
+
 
 _**Note concerning Solidworks used at COPL for Computer-Aided Design**_ : Make sure you have all the parts of the assembly in the file when you open it. Solidworks can create an assembly by opening the parts in the same folder, so if you try to open an assembly and the file cannot find the parts, an error will occur.
