@@ -1,4 +1,4 @@
-Refer to this guide by Thorlabs for the polishing [[here|https://www.thorlabs.com/drawings/bf7b464504260c93-95A1247E-BBFC-0EF2-3994F1ED578F6E4B/FN96A-Manual.pdf]]
+Refer to this guide by Thorlabs for the polishing [[here|https://www.thorlabs.com/drawings/5d5d6b01ae206d3d-0D79D37A-EC8C-DEBF-5C455E582EABAB99/FN96A-Manual.pdf]]
 
 
 All of the material is available at the 0775 lab.
