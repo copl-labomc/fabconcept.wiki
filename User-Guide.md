@@ -1,13 +1,15 @@
 This page has all the info on how to operate the fiber tower. If you are just drawing, this guide is for you. If you are the one maintaining or upgrading the tower, see the developper's manual.
 
-## Making the preform
+## Assembling the preform
 
-The
+… Text to be completed from Sahar’s draft :)
 
-| Column Header | Column Header |
-| ----------- | ----------- |
-| Row 1, Column 1 | Row 1, Column 2 |
-| Row 2, Column 1 | Row 2, Column 2 |
+The following nominal diameters can be assembled together relatively well, see the comments column for more details.
+
+| ID test tube | Order info | OD cladding tube | ID cladding tube | Order info | Comments | 
+| ----------- | ----------- | ----------- | ----------- | ----------- | ----------- |
+| Row 1, Column 1 | Row 1, Column 2 | Row 1, Column 2 | Row 1, Column 2 | Row 1, Column 2 | Row 1, Column 2 |
+| Row 2, Column 1 | Row 2, Column 2 | Row 1, Column 2 | Row 1, Column 2 | Row 1, Column 2 | Row 1, Column 2 |
 
 
 ## Installing the preform
