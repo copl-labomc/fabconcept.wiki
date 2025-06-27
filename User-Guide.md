@@ -4,12 +4,14 @@ This page has all the info on how to operate the fiber tower. If you are just dr
 
 … Text to be completed from Sahar’s draft :)
 
-The following nominal diameters can be assembled together relatively well, see the comments column for more details.
+The following nominal diameters can be assembled together relatively well, in order from best to worst, see the comments column for more details.
 
-| ID test tube | Order info | OD cladding tube | ID cladding tube | Order info | Comments | 
+| ID test tube | Order info | OD clad tube | ID clad tube | Order info | Comments | 
 | ----------- | ----------- | ----------- | ----------- | ----------- | ----------- |
-| Row 1, Column 1 | Row 1, Column 2 | Row 1, Column 2 | Row 1, Column 2 | Row 1, Column 2 | Row 1, Column 2 |
-| Row 2, Column 1 | Row 2, Column 2 | Row 1, Column 2 | Row 1, Column 2 | Row 1, Column 2 | Row 1, Column 2 |
+| 10.3 mm | … | … | 12.7 mm | … | Occasionnal lunmps in the cladding outer wall |
+| 14.0 mm | … | … | 12.7 mm | … | Hard to assemble since de core is about ~0.65 mm than the hole |
+| 14.0 mm | … | … | 21.9 mm | … | Too much gap, way too uneven cladding |
+| … | … | … | 9.5 mm | … | To be tested. |
 
 
 ## Installing the preform
