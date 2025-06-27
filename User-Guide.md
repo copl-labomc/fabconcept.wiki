@@ -6,13 +6,11 @@ This page has all the info on how to operate the fiber tower. If you are just dr
 
 The following nominal diameters can be assembled together relatively well, in order from best to worst, see the comments column for more details.
 
-| ID test tube | Order info | OD clad tube | ID clad tube | Order info | Comments | 
+| OD test tube | ID test tube | Order info | OD clad tube | ID clad tube | Order info | Comments | 
 | ----------- | ----------- | ----------- | ----------- | ----------- | ----------- |
-| 10.3 mm | … | … | 12.7 mm | … | Occasionnal lunmps in the cladding outer wall |
-| 14.0 mm | … | … | 12.7 mm | … | Hard to assemble since de core is about ~0.65 mm than the hole |
-| 14.0 mm | … | … | 21.9 mm | … | Too much gap, way too uneven cladding |
-| … | … | … | 9.5 mm | … | To be tested. |
-
+| 12 mm | 10.3 mm | … | 19 mm | 12.7 mm | [8532K15](https://www.mcmaster.com/catalog/131/4119/8532K15) | Occasional lunmps in the cladding outer wall |
+| 16 mm | 14.0 mm | … | 19 mm | 12.7 mm | 19 mm | Hard to assemble since de core is about ~0.65 mm than the hole |
+| 16 mm | 14.0 mm | … | … | 21.9 mm | … | Too much gap, way too uneven cladding |
 
 ## Installing the preform
 To install the preform, use the preform holder to hold the preform in place in a way that it does not touch the inside of the oven. A weight should be attached to the bottom of the preform. The weight's attach point on the preform should be a little lower than the thermocouple yellow plug. To easily move the preform up and down, unscrew the top two screws on the metal cylinder that couples the motor to the lead screw and turn it. Tighten it up when it is in place.
