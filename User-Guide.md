@@ -22,10 +22,10 @@ To install the preform, use the preform holder to hold the preform in place in a
 
 
 ## Turning everything on
-To turn on the tower, make sure the two wires labeled "Jauge" and "Four" are plugged into the power bar. First, turn on the power bar. This will send power to the motors and to the laser sensor as well as start heating the oven. Next, make sure the beige usb cable is plugged into the laptop computer and click on the "Launch fiber tower" executable. This will launch the control interface.
+To turn on the tower, make sure the (purple) electronics box power cord is plugged into the power bar, then turn on the power bar. This will send power to the motors and to the laser sensor as well as start heating the oven. Next, make sure the USB cable is plugged into the laptop computer and click on the "Launch fiber tower" executable. This will launch the control interface.
 
 ## Heating the preform
 Currently, the optimal temperature to draw at is 170 C. Close the two irises as much as you can to stop turbulent air flow from interfering with the heating. The temperature setting can be adjusted with the temperature controller.
 
 ## Drawing the fiber
-Once the weight started falling, let the fiber stretch itself until it is thin enough to fit in the capstan and start it's motor. Once the tip reaches the spool, use a piece of tape to secure it to the spool. Everything should be set up. You can control the capstan and preform speed manually with the potentiometers or you can use the automatic mode by sending a desired diameter. In automatic mode, the theoretical speeds are calculated to draw a fiber with a certain diameter. To use it, the preform's diameter needs to be changed in the config file. The other settings in the config are optimized and should not be modified unless you know what you are doing.
+Once the weight starts falling, let the fiber stretch itself until it is thin enough to fit in the capstan and start its motor. Once the tip reaches the spool, use a piece of tape to secure it to the spool. Cut the large bottom of part of the fiber that is attached to the weight. You can control the capstan and preform speed manually with the potentiometers or you can use the automatic mode by sending a desired diameter. In automatic mode, the theoretical speeds are calculated to draw a fiber with a certain diameter. To use it, the preform's diameter needs to be changed in the config file. The other settings in the config are optimized and should not be modified unless you know what you are doing.
