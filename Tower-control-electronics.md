@@ -1,8 +1,10 @@
-![Fiber_tower_circuit_schéma](https://github.com/user-attachments/assets/2893519c-8224-4609-a420-cb6e0c47d7e5)
-The schematic file is in the Electronics folder. This was made using Fritzing beta version 0.9.3  
+# Schematic
+The schematic file is in the Electronics folder. This was made using Fritzing beta version 0.9.3 
+![Fiber_tower_circuit_schéma](https://github.com/user-attachments/assets/2893519c-8224-4609-a420-cb6e0c47d7e5) 
 
+# Electronics box
+All the electronics are in the box. This is the interior view. All major components are labelled on the following image. The oven power controller powers the oven and maintains the constant temperature set on the oven temperature display. The temperature display is connected to the thermocouple in the oven. The Keyence 24V power source powers the motor drivers which are model DM542T. The motor driver aligned with the P label controls the preform motor, the C driver controls the capstan motor and the S driver controls the spool motor. The Arduino is underneath the temperature display in this image and so is the board containing the relays and the LEDs. The laser sensor cable is also connected in the box to the 24V power supply. The laser sensor module itself is outside the box.
 ![fiber_tower_electronics](https://github.com/user-attachments/assets/8d709597-a3a6-4217-a370-d6a82ed40338)
 
-Refer to these images in case a wire disconnects from the Arduino controller.
-![F97FA0D5-9778-4CA8-AB24-21DDC17FA99D](https://github.com/user-attachments/assets/a5591820-4470-4dbe-82ad-462d1ad716b9)
-![1C773F52-9109-4A21-AFF2-DCEC5A9B27B6](https://github.com/user-attachments/assets/8904dafe-8937-41f4-bc0a-189c3c75fb1a)
+Here is a view from the front. The temperature display is on top, the two potentiometers control the preform motor speed and the capstan (and spool) motor speed, and the switches below toggle the oven and the motors respectively. The LEDs are connected such that they are on when the switches are toggled on. They are inside the box on the board and so they act only as an indicator that things are working.
+![IMG_0828](https://github.com/user-attachments/assets/c1186431-cd41-4791-a7ab-f40f4a443685)
