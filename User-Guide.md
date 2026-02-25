@@ -22,7 +22,8 @@ To install the preform, use the preform holder to hold the preform in place in a
 
 
 ## Turning everything on
-To turn on the tower, make sure the (purple) electronics box power cord is plugged into the power bar, then turn on the power bar. This will send power to the motors and to the laser sensor as well as start heating the oven. Next, make sure the USB cable is plugged into the laptop computer and click on the "Launch fiber tower" executable. This will launch the control interface.
+To turn on the tower, make sure the (purple) electronics box power cord is plugged into the power bar, then turn on the power bar. This will send power to the motors and to the laser sensor as well as start heating the oven. Turn on the switches for the oven and motors. Next, make sure the USB cable is plugged into the laptop computer and click on the "Launch fiber tower" executable. This will launch the control interface.
+![IMG_0828](https://github.com/user-attachments/assets/69cbc3d5-758d-48c7-bd6e-b96e1f01b336)
 
 ## Heating the preform
 Currently, the optimal temperature to draw at is 170 C. Close the two irises as much as you can to stop turbulent air flow from interfering with the heating. The temperature setting can be adjusted with the temperature controller.
