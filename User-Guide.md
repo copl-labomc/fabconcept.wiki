@@ -7,7 +7,7 @@ This page has all the info on how to operate the fiber tower. If you are just dr
 The following nominal diameters can be assembled together relatively well, in order from best to worst, see the comments column for more details.
 
 | OD test tube | ID test tube | Order # | OD clad tube | ID clad tube | Order # | Comments | 
-| ----------- | ----------- | ----------- | ----------- | ----------- | ----------- |
+| ----------- | ----------- | ----------- | ----------- | ----------- | ----------- | ----------- |
 | 12 mm | 10.3 mm | … | 19 mm | 12.7 mm | 8532K15 | Occasional lunmps in the cladding outer wall |
 | 16 mm | 14.0 mm | … | 19 mm | 12.7 mm | 8532K15 | Hard to assemble since de core is about ~0.65 mm than the hole |
 | 16 mm | 14.0 mm | … | … | 21.9 mm | … | Too much gap, way too uneven cladding |
@@ -30,3 +30,6 @@ Currently, the optimal temperature to draw at is 170 C. Close the two irises as 
 
 ## Drawing the fiber
 Once the weight starts falling, let the fiber stretch itself until it is thin enough to fit in the capstan and start its motor. Once the tip reaches the spool, use a piece of tape to secure it to the spool. Cut the large bottom of part of the fiber that is attached to the weight. You can control the capstan and preform speed manually with the potentiometers or you can use the automatic mode by sending a desired diameter. In automatic mode, the theoretical speeds are calculated to draw a fiber with a certain diameter. To use it, the preform's diameter needs to be changed in the config file. The other settings in the config are optimized and should not be modified unless you know what you are doing.
+
+## Do NOT forget to turn EVERYTHING off when you leave! ##
+Even the motors overheat when they are left under power. 
