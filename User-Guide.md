@@ -6,7 +6,7 @@ This page has all the info on how to operate the fiber tower. If you are just dr
 
 The following nominal diameters can be assembled together relatively well, in order from best to worst, see the comments column for more details.
 
-| OD test tube | ID test tube | Order # | OD clad tube | ID clad tube | Order # | Comments | 
+| OD test tube | ID test tube | Part # | OD clad tube | ID clad tube | Part # | Comments | 
 | ----------- | ----------- | ----------- | ----------- | ----------- | ----------- | ----------- |
 | 16 mm | 14 mm | … | 19.05 mm | 15.875 mm | 8532K16 or 8532K17 | Occasional lumps in the cladding outer wall |
 | 12 mm | 10.3 mm | … | 19.05 mm | 12.7 mm | 8532K15 | Occasional lumps in the cladding outer wall |
