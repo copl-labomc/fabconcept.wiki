@@ -26,10 +26,12 @@ To turn on the tower, make sure the (purple) electronics box power cord is plugg
 ![IMG_0828](https://github.com/user-attachments/assets/69cbc3d5-758d-48c7-bd6e-b96e1f01b336)
 
 ## Heating the preform
-Currently, the optimal temperature to draw at is 170 C. Close the two irises as much as you can to stop turbulent air flow from interfering with the heating. The temperature setting can be adjusted with the temperature controller.
+Currently, the optimal temperature to draw at is 170 C or just above. Close the two irises as much as you can to stop turbulent air flow from interfering with the heating. The temperature setting can be adjusted with the temperature controller.
 
 ## Drawing the fiber
-Once the weight starts falling, let the fiber stretch itself until it is thin enough to fit in the capstan and start its motor. Once the tip reaches the spool, use a piece of tape to secure it to the spool. Cut the large bottom of part of the fiber that is attached to the weight. You can control the capstan and preform speed manually with the potentiometers or you can use the automatic mode by sending a desired diameter. In automatic mode, the theoretical speeds are calculated to draw a fiber with a certain diameter. To use it, the preform's diameter needs to be changed in the config file. The other settings in the config are optimized and should not be modified unless you know what you are doing.
+Once the weight starts falling, let the fiber stretch itself until it is thin enough to fit in the capstan and start its motor. Once the tip reaches the spool, use a piece of tape to secure it to the spool. Cut the large bottom part of the fiber that is attached to the weight. You can control the capstan and preform speed manually with the potentiometers or you can use the automatic mode by sending a desired diameter. In automatic mode, the theoretical speeds are calculated to draw a fiber with a certain diameter. To use it, the preform's diameter needs to be changed in the config file. The other settings in the config are optimized and should not be modified unless you know what you are doing.
+
+If the spool starts pulling on the fiber and causing it to be under tension, use the spool speed adjustment slider in the software to slow down the spool rotation. The sweet spot when pulling at a capstan speed of about 150 is -2.6%, but this may vary depending on the speed set on the potentiometer.
 
 ## Do NOT forget to turn EVERYTHING off when you leave! ##
 Even the motors overheat when they are left under power. 
