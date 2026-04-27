@@ -21,6 +21,8 @@ McMaster-Carr
 ## Installing the preform
 To install the preform, use the preform holder to hold the preform in place in a way that it does not touch the inside of the oven. A weight should be attached to the bottom of the preform. The weight's attach point on the preform should be a little lower than the thermocouple yellow plug. To easily move the preform up and down, unscrew the top two screws on the metal cylinder that couples the motor to the lead screw and turn it. Tighten it up when it is in place.
 
+If the preform isn't long enough to reach the preform holder, drill a hole in both ends. Fasten a weight on either end and insert one of the weights in the preform holder this will allow the preform to hang in the oven.
+
 
 ## Turning everything on
 To turn on the tower, make sure the (purple) electronics box power cord is plugged into the power bar, then turn on the power bar. Turn on the switches for the oven and motors. This will send power to the motors and to the laser sensor as well as start heating the oven. Next, make sure the USB cable is plugged into the laptop computer and click on the "Launch fiber tower" executable. This will launch the control interface.
