@@ -10,7 +10,7 @@ The following nominal diameters can be assembled together relatively well, in or
 | ----------- | ----------- | ----------- | ----------- | ----------- | ----------- | ----------- |
 | 16 mm | 14 mm | … | 19.05 mm | 15.875 mm | 8532K16 or 8532K17 | Occasional lumps in the cladding outer wall |
 | 12 mm | 10.3 mm | … | 19.05 mm | 12.7 mm | 8532K15 | Occasional lumps in the cladding outer wall |
-| 16 mm | 14.0 mm | … | 19.05 mm | 12.7 mm | 8532K15 | Hard to assemble since de core is about ~0.65 mm than the hole |
+| 16 mm | 14.0 mm | … | 19.05 mm | 12.7 mm | 8532K15 | Hard to assemble since the core is about ~0.65 mm than the hole |
 | 16 mm | 14.0 mm | … | … | 21.9 mm | … | Too much gap, way too uneven cladding |
 
 Order links
