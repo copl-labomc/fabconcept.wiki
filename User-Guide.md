@@ -8,9 +8,9 @@ The following nominal diameters can be assembled together relatively well, in or
 
 | OD test tube | ID test tube | Part # | OD clad tube | ID clad tube | Part # | Comments | 
 | ----------- | ----------- | ----------- | ----------- | ----------- | ----------- | ----------- |
-| 16 mm | 14 mm | … | 19.05 mm | 15.875 mm | 8532K16 or 8532K17 | Occasional lumps in the cladding outer wall |
-| 12 mm | 10.3 mm | … | 19.05 mm | 12.7 mm | 8532K15 | Occasional lumps in the cladding outer wall |
-| 16 mm | 14.0 mm | … | 19.05 mm | 12.7 mm | 8532K15 | Hard to assemble since the core is about ~0.65 mm than the hole |
+| 16 mm | 14 mm | … | 19.05 mm (3/4") | 15.875 mm (5/8") | 8532K16 or 8532K17 | Occasional lumps in the cladding outer wall |
+| 12 mm | 10.3 mm | … | 19.05 mm (3/4") | 12.7 mm (1/2") | 8532K15 | Occasional lumps in the cladding outer wall |
+| 16 mm | 14.0 mm | … | 19.05 mm (3/4") | 12.7 mm (1/2") | 8532K15 | Hard to assemble since the core is about ~0.65 mm than the hole |
 | 16 mm | 14.0 mm | … | … | 21.9 mm | … | Too much gap, way too uneven cladding |
 
 Order links
