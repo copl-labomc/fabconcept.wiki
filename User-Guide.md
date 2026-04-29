@@ -36,5 +36,7 @@ Once the weight starts falling, let the fiber stretch itself until it is thin en
 
 If the spool starts pulling on the fiber and causing it to be under tension, use the spool speed adjustment slider in the software to slow down the spool rotation. The sweet spot when pulling at a capstan speed of about 150 is -2.6%, but this may vary depending on the speed set on the potentiometer.
 
+<img width="485" height="420" alt="Fiber_tower_software" src="https://github.com/user-attachments/assets/37edfa1a-5ca4-40ba-b20f-8fb1f0ee73c4" />
+
 ## Do NOT forget to turn EVERYTHING off when you leave! ##
 Even the motors overheat when they are left under power. 
