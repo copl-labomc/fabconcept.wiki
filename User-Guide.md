@@ -19,7 +19,7 @@ McMaster-Carr
 8532K15 [https://www.mcmaster.com/catalog/131/4119/8532K15](https://www.mcmaster.com/catalog/131/4119/8532K15)
 
 ## Installing the preform
-To install the preform, use the preform holder to hold the preform in place in a way that it does not touch the inside of the oven. A weight should be attached to the bottom of the preform. The weight's attach point on the preform should be a little lower than the thermocouple yellow plug. To easily move the preform up and down, unscrew the top two screws on the metal cylinder that couples the motor to the lead screw and turn it. Tighten it up when it is in place.
+To install the preform, use the preform holder to hold the preform in place in a way that it does not touch the inside of the oven. A weight should be attached to the bottom of the preform. The weight's attach point on the preform should be a little lower than the thermocouple yellow plug. If the preform is too high, the hole where the weight is attached might cause the preform to split in half when it begins to fall. One way to avoid this is to align the center of the preform with the thermocouple. To easily move the preform up and down, unscrew the top two screws on the metal cylinder that couples the motor to the lead screw and turn it. Tighten it up when it is in place.
 
 If the preform isn't long enough to reach the preform holder, drill a hole in both ends. Fasten a weight on either end and insert one of the weights in the preform holder this will allow the preform to hang in the oven.
 
